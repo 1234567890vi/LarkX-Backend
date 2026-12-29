@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.db
+data/
+releases/
+jwt_secret.txt
+.dev_admin_password
+.env
